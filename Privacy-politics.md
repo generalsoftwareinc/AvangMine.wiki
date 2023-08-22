@@ -1,4 +1,4 @@
-# Privacy Policy of the AvangMine Application
+# Privacy Politics of the AvangMine Application
 
 1. Collection of Personal Information:
 
